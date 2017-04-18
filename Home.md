@@ -1,1 +1,1 @@
-Welcome to the docker-demo wiki!
+`docker-demo` is a simple NodeJS/Postgres/Memcached based application setup using [Docker](https://www.docker.com) containers. The idea is to demonstrate how easy it is to setup the entire stack is exactly 1 dependency in your machine i.e. [Docker](https://www.docker.com). Project makes use of [docker-compose](https://docs.docker.com/compose) a sibling tool of [Docker](https://www.docker.com) which enables spinning up multiple containers joined in one or more networks with simple commands.
